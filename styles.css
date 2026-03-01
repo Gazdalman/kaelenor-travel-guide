@@ -1,0 +1,138 @@
+/* Kaelenor Travel Guide Stylesheet
+   Theme: Obsidian, Blood-Red, Dwarven Silver & Elven Gold
+*/
+
+:root {
+  --deep-bg: #0f0f0f;       /* Deepest black */
+  --surface-bg: #1a1a1a;    /* Dark grey section background */
+  --text-main: #d1d1d1;     /* Light grey text */
+  --blood-red: #990000;     /* Accents and headers */
+  --bright-red: #ff1a1a;    /* Hover states and warnings */
+
+  /* Metallic Accents */
+  --dwarven-silver: #b8c2c9; /* Cool, bright silver for Avaloth */
+  --elven-gold: #c5a059;     /* Warm, ancient gold for Kluuth'Ain */
+  --iron-grey: #404040;      /* Darker border grey */
+}
+
+body {
+  background-color: #0f0f0f;
+  color: #d1d1d1;
+  font-family: 'Georgia', serif;
+  font-size: 20;
+  letter-spacing: 1px;
+  margin: 0;
+  padding: 20px;
+  max-width: 950px;
+  margin: auto;
+  border-left: 2px solid #b8c2c9;
+  border-right: 2px solid #c5a059;
+}
+
+#welcome_header {
+  text-align: center;
+  padding: 50px 20px;
+  margin-bottom: 40px;
+  border: 1px solid #404040;
+  border-bottom: 3px solid #990000;
+  border-radius: 0 0 20px 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+}
+
+#welcome_header h1 {
+  color: #b8c2c9;
+  letter-spacing: 3px;
+  font-family: 'Georgia', serif;
+  margin: 0;
+  text-shadow: 2px 2px 0px #990000;
+}
+
+#welcome_header h2 {
+  color: #c5a059;
+  font-family: 'Georgia', serif;
+  margin-top: 10px;
+  opacity: 0.9;
+}
+
+h2 {
+  text-align: center;
+  color: #990000;
+  border-bottom: 1px solid #404040;
+  padding-bottom: 10px;
+}
+
+h3 {
+  font-size: 2rem;
+  margin-top: 20px;
+}
+
+#avaloth h3 {
+  color: #b8c2c9;
+  text-shadow: 0 0 10px rgba(184, 194, 201, 0.3);
+}
+
+#kluuth_ain h3 {
+  color: #c5a059;
+  text-shadow: 0 0 10px rgba(197, 160, 89, 0.3);
+}
+
+#avaloth, #kluuth_ain {
+  background: #1a1a1a;
+  padding: 30px;
+  margin-bottom: 50px;
+  border: 1px solid #2a2a2a;
+  position: relative;
+}
+
+#avaloth {
+  border-left: 6px solid #b8c2c9;
+}
+
+#kluuth_ain {
+  border-left: 6px solid #c5a059;
+}
+
+h4 {
+  color: #990000;
+  border-bottom: 1px solid #333;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+a {
+  color: #c5a059;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+a:hover {
+  color: #b8c2c9;
+  text-decoration: underline;
+}
+
+#about_title {
+  text-align: center;
+}
+
+#about_content {
+  font-size: 30px;
+  text-align: center;
+}
+
+.warning {
+  display: block;
+  background: #250000;
+  color: #ff1a1a;
+  padding: 20px;
+  border: 1px solid #990000;
+  margin: 20px 0;
+  text-align: center;
+  box-shadow: inset 0 0 15px black;
+}
+
+.sub_section {
+  background: rgba(0,0,0,0.3);
+  padding: 15px;
+  margin-top: 15px;
+  border-radius: 4px;
+}
